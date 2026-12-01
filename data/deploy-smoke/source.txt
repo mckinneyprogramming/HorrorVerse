@@ -1,2 +1,2 @@
-https://github.com/mckinneyprogramming/HorrorVerse/actions/runs/46303686299
+https://github.com/mckinneyprogramming/HorrorVerse/actions/runs/46550664220
 Deploy smoke
